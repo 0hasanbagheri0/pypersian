@@ -1,0 +1,9 @@
+LICENSE
+README.md
+pyproject.toml
+src/persiantools/__init__.py
+src/persiantools/text_utils.py
+src/persiantools.egg-info/PKG-INFO
+src/persiantools.egg-info/SOURCES.txt
+src/persiantools.egg-info/dependency_links.txt
+src/persiantools.egg-info/top_level.txt
