@@ -5,4 +5,4 @@
 ## نصب
 
 ```bash
-pip install persiantools
+pip install persiantools"# persiantools" 
