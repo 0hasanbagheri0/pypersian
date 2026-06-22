@@ -1,8 +1,8 @@
-# PersianTools
+# PyPersian
 
-ابزارهای کاربردی برای پردازش متن و داده‌های فارسی در پایتون
+ابزارهای کاربردی برای پردازش متن و داده‌های فارسی
 
 ## نصب
 
 ```bash
-pip install persiantools"# persiantools" 
+pip install pypersian

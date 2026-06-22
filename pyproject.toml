@@ -3,12 +3,12 @@ requires = ["setuptools>=61.0", "wheel"]
 build-backend = "setuptools.build_meta"
 
 [project]
-name = "persiantools"  # ← این اسم کتابخانه‌ست که توی PyPI ثبت میشه
-version = "0.1.0"
+name = "pypersian"
+version = "0.2.0"
 description = "ابزارهای کاربردی برای پردازش متن و داده‌های فارسی"
 readme = "README.md"
 authors = [
-    {name = "Hasan Bagheri", email = "hasan111bagheri@gmail.com"}
+    {name = "Hasan Bagheri", email = "hasan111bagher@gmail.com"}
 ]
 license = {text = "MIT"}
 classifiers = [
@@ -22,9 +22,9 @@ requires-python = ">=3.7"
 dependencies = []
 
 [project.urls]
-Homepage = "https://github.com/0hasanbagheri0/persiantools"
-Repository = "https://github.com/0hasanbagheri0/persiantools"
-Issues = "https://github.com/0hasanbagheri0/persiantools/issues"
+Homepage = "https://github.com/0hasanbagheri0/pypersian"
+Repository = "https://github.com/0hasanbagheri0/pypersian"
+Issues = "https://github.com/0hasanbagheri0/pypersian/issues"
 
 [tool.setuptools.packages.find]
 where = ["src"]
