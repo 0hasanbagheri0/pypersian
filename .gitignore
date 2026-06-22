@@ -1,0 +1,33 @@
+# محیط‌های مجازی
+venv/
+env/
+ENV/
+.venv
+
+# فایل‌های بیلد و کش پایتون
+__pycache__/
+*.py[cod]
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+
+# فایل‌های مربوط به IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+.DS_Store
