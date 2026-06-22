@@ -5,4 +5,4 @@
 ## نصب
 
 ```bash
-pip install pypersian
+pip install pypersian"# pypersian" 
