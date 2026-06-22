@@ -1,5 +1,5 @@
 # PyPersian
-
+[![PyPI version](https://badge.fury.io/py/pypersian.svg)](https://badge.fury.io/py/pypersian)
 ابزارهای کاربردی برای پردازش متن و داده‌های فارسی در پایتون.
 
 ## 🚀 ویژگی‌ها
